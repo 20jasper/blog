@@ -10,6 +10,7 @@ export const blogTags = [
 	'go',
 	'traffic design',
 	'math',
+	'life',
 ] as const;
 
 const blogTagSchema = z.enum(blogTags);
