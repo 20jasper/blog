@@ -272,8 +272,14 @@ export const booksStarted: Book[] = [
 	{
 		title: 'Data-Oriented Programming: Reduce Software Complexity',
 		author: 'Yehonathan Sharvit',
-		readDate: { start: new Date('2026-11-13'), end: null },
-		rating: null,
+		readDate: { start: new Date('2026-11-13'), end: new Date('2026-11-21') },
+		rating: 2,
+	},
+	{
+		title: 'Docker in Action, Third Edition',
+		author: 'Jeff Nickoloff and Stephen Kuenzli',
+		readDate: { start: new Date('2026-11-9'), end: new Date('2026-12-4') },
+		rating: 4,
 	},
 ].toSorted(Order.combine(byDateDesc('end'), byDateDesc('start')));
 
@@ -303,6 +309,14 @@ const toRead: UnreadBook[] = [
 	{
 		title: 'Refactoring English',
 		author: 'Michael Lynch',
+	},
+	{
+		title: 'Agentic Design Patterns',
+		author: 'Antonio Gulli',
+	},
+	{
+		title: 'Compilers: Principles, Techniques, and Tools, 2nd Edition',
+		author: 'Alfred V. Aho, Monica S. Lam, Ravi Sethi, and Jeffrey D. Ullman',
 	},
 ];
 
