@@ -1,7 +1,5 @@
 {
-	"prettier.documentSelectors": ["**/*.astro"],
-	"editor.defaultFormatter": "esbenp.prettier-vscode",
-	"prettier.enable": true,
+	"editor.defaultFormatter": "oxc.oxc-vscode",
 	"tailwindCSS.includeLanguages": {
 		"astro": "html"
 	},

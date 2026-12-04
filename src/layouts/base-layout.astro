@@ -24,7 +24,7 @@ const { math, title, description, noindex, navLinks } = Astro.props;
 		noindex={noindex}
 	/>
 
-	<body class="bg-background text-foreground flex min-h-screen flex-col px-4 font-sans text-xl">
+	<body class="flex min-h-screen flex-col bg-background px-4 font-sans text-xl text-foreground">
 		<Header
 			border="bottom"
 			links={navLinks}
@@ -53,7 +53,7 @@ const { math, title, description, noindex, navLinks } = Astro.props;
 						Next<span aria-hidden="true">→</span>
 					</a>
 				</nav>
-				<p class="text-foreground-secondary text-center text-sm">
+				<p class="text-center text-sm text-foreground-secondary">
 					&copy; {new Date().getFullYear()}
 					{NAME}. &copy; 2020 VSCode Orange Theme{' '}
 					<a href="https://marketplace.visualstudio.com/items?itemName=Rax.vscode-orange-theme">

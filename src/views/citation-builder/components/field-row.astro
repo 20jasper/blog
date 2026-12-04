@@ -12,7 +12,7 @@ const { for: forId, label, hint } = Astro.props;
 <div class="field-row flex w-full flex-col gap-1">
 	<label
 		for={forId}
-		class="text-foreground text-base font-semibold"
+		class="text-base font-semibold text-foreground"
 	>
 		{label}
 		<span
@@ -27,7 +27,7 @@ const { for: forId, label, hint } = Astro.props;
 		so a hint-less row stays aligned with its row-mate. */}
 	<p
 		id={`${forId}-hint`}
-		class="text-foreground-secondary text-xs sm:min-h-4"
+		class="text-xs text-foreground-secondary sm:min-h-4"
 	>
 		{hint}
 	</p>
