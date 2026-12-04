@@ -275,6 +275,12 @@ export const booksStarted: Book[] = [
 		readDate: { start: new Date('2026-11-13'), end: null },
 		rating: null,
 	},
+	{
+		title: 'Docker in Action, Third Edition',
+		author: 'Jeff Nickoloff and Stephen Kuenzli',
+		readDate: { start: new Date('2026-11-9'), end: new Date('2026-12-4') },
+		rating: 4,
+	},
 ].toSorted(Order.combine(byDateDesc('end'), byDateDesc('start')));
 
 type UnreadBook = Omit<Book, 'readDate' | 'rating'>;
@@ -303,6 +309,14 @@ const toRead: UnreadBook[] = [
 	{
 		title: 'Refactoring English',
 		author: 'Michael Lynch',
+	},
+	{
+		title: 'Agentic Design Patterns',
+		author: 'Antonio Gulli',
+	},
+	{
+		title: 'Compilers: Principles, Techniques, and Tools, 2nd Edition',
+		author: 'Alfred V. Aho, Monica S. Lam, Ravi Sethi, and Jeffrey D. Ullman',
 	},
 ];
 
