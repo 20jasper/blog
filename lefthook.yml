@@ -2,7 +2,7 @@ pre-commit:
   commands:
     format:
       glob: '*.{ts,tsx,js,jsx,json,astro,md,mdx,css}'
-      run: pnpm prettier {staged_files} --write
+      run: pnpm oxfmt {staged_files}
       stage_fixed: true
 
 pre-push:

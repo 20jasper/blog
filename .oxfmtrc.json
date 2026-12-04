@@ -1,0 +1,19 @@
+{
+	"$schema": "./node_modules/oxfmt/configuration_schema.json",
+	"semi": true,
+	"tabWidth": 2,
+	"singleQuote": true,
+	"useTabs": true,
+	"singleAttributePerLine": true,
+	"printWidth": 80,
+	"sortPackageJson": false,
+	"sortTailwindcss": { "stylesheet": "./src/styles/global.css" },
+	"astro": {},
+	"associations": [
+		{
+			"files": ["**/*.astro"],
+			"language": "astro"
+		}
+	],
+	"ignorePatterns": ["pnpm-lock.yaml", ".astro", "vendor/", "TagsList.astro"]
+}
