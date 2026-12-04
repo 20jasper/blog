@@ -19,7 +19,7 @@ const { slug, title, date, tags } = Astro.props;
 >
 	<h3 class="leading-none">{title}</h3>
 </a>
-<div class="text-foreground-secondary m-0 pt-2">
+<div class="m-0 pt-2 text-foreground-secondary">
 	{tags.length > 0 && <TagsList tags={tags} />}
 	<FormattedDate date={date} />
 </div>
