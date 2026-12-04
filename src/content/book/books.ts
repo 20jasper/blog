@@ -272,8 +272,8 @@ export const booksStarted: Book[] = [
 	{
 		title: 'Data-Oriented Programming: Reduce Software Complexity',
 		author: 'Yehonathan Sharvit',
-		readDate: { start: new Date('2026-11-13'), end: null },
-		rating: null,
+		readDate: { start: new Date('2026-11-13'), end: new Date('2026-11-21') },
+		rating: 2,
 	},
 	{
 		title: 'Docker in Action, Third Edition',
