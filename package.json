@@ -50,7 +50,7 @@
 		"feed": "^6.0.0",
 		"knip": "^6.51.1",
 		"lefthook": "^2.2.1",
-		"oxfmt": "^0.81.0",
+		"oxfmt": "^0.83.0",
 		"oxlint": "^1.85.0",
 		"oxlint-tsgolint": "^7.0.2001",
 		"remark-cli": "^12.0.1",
