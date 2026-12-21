@@ -204,8 +204,8 @@ importers:
         specifier: ^3.7.3
         version: 3.7.3
       '@netlify/edge-functions':
-        specifier: ^4.0.0
-        version: 4.0.0
+        specifier: ^5.1.0
+        version: 5.1.0
       '@tailwindcss/typography':
         specifier: ^0.5.20
         version: 0.5.20(tailwindcss@4.3.3)
@@ -1007,8 +1007,8 @@ packages:
     resolution: {integrity: sha512-wviHbvbrfinLqUMv1nPN4wquMpDK1aMLzdGMVjaC0Vs74G536bvpk5cYj+KMYk0pr1u+8Ludze0En5O9pi8LuQ==}
     engines: {node: ^18.14.0 || >=20}
 
-  '@netlify/edge-functions@4.0.0':
-    resolution: {integrity: sha512-0jerPQQ5mLczl7jwCRfTJsLcaiXbvPOC+Whtxxk7IHdz24OvZGjUtVHAxhppjT8wcX48I7C6oAff04QdQDMTfw==}
+  '@netlify/edge-functions@5.1.0':
+    resolution: {integrity: sha512-fxY8Amhux8pLsJJDn57v0wckbDbFjOBTxhAtHMQ5Ez+IJEeOKnfWBrqI0268UkbAT/djpWOKDpXFCSgfOk1XQA==}
     engines: {node: '>=22.12.0'}
 
   '@netlify/otel@5.1.5':
@@ -1019,8 +1019,12 @@ packages:
     resolution: {integrity: sha512-cW8weDvsKV7zfia2m5EcBy6KILGoPD+eYZ3qWNGnIo05DGF28goPES0xKSDkNYgAF/2rRSIhie2qcBhbGVgSRg==}
     engines: {node: ^18.14.0 || >=20}
 
-  '@netlify/types@3.0.0':
-    resolution: {integrity: sha512-zRCidsQgI4CZWrZB/kmwdPf0QbSNljakfNSLizFvrsSA3UcUrTWSBNMVKmZnob92/8ESeUN0ewXLOlffJU+ATQ==}
+  '@netlify/runtime-utils@3.2.0':
+    resolution: {integrity: sha512-HKHWxMgvsfrowLaJ7yT9cfwgUW+JqIWnJzI6229jWTayPw9Zo/h25NrRMOym+vAbQrt34j0GAL2Db3uzTnfnRg==}
+    engines: {node: '>=22.12.0'}
+
+  '@netlify/types@4.1.0':
+    resolution: {integrity: sha512-7ZEBvOy3HeOLXfEyFRv22+OZEWXH6AzPckPt6W9chKDKIchOlwgDwdWDbP+SwomRMa6tuu8b1y+mrKCf1C34/Q==}
     engines: {node: '>=22.12.0'}
 
   '@npmcli/config@8.3.4':
@@ -5101,9 +5105,10 @@ snapshots:
       write-file-atomic: 5.0.1
     optional: true
 
-  '@netlify/edge-functions@4.0.0':
+  '@netlify/edge-functions@5.1.0':
     dependencies:
-      '@netlify/types': 3.0.0
+      '@netlify/runtime-utils': 3.2.0
+      '@netlify/types': 4.1.0
 
   '@netlify/otel@5.1.5(supports-color@9.4.0)':
     dependencies:
@@ -5119,7 +5124,9 @@ snapshots:
   '@netlify/runtime-utils@2.3.0':
     optional: true
 
-  '@netlify/types@3.0.0': {}
+  '@netlify/runtime-utils@3.2.0': {}
+
+  '@netlify/types@4.1.0': {}
 
   '@npmcli/config@8.3.4':
     dependencies:
